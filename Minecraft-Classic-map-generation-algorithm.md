@@ -89,9 +89,94 @@ for y in height {
 By doing so the block array is populated with lava at height 0, stone along with a variable thickness layer of dirt up to the heightMap elevation for that column and then air above.
 
 ## Carve out caves
-// Todo
+
+This step involves creating multiple snaking caves of variable length which vary in direction and radius along their length. The total number of caves is given by width x height x depth / 8192
+
+For each cave:
+```
+Let cavePos be a random point (x,y,z) within the (width,height,depth) space.
+Let caveLength be randomFloat() * randomFloat() * 200
+
+//cave direction is given by two angles and corresponding rate of change in those angles, spherical coordinates perhaps?
+Let theta be randomFloat() * Pi * 2
+Let deltaTheta be 0
+Let phi be randomFloat() * Pi * 2
+Let deltaPhi be 0
+
+Let caveRadius be randomFloat() * randomFloat() 
+
+for len in caveLength {
+	set cavePos.x to previous value + sin(theta) * cos(phi)
+	set cavePos.y to previous value + cos(theta) * cos(phi)
+	set cavePos.z to previous value + sin(phi)
+	
+	set theta to deltaTheta * 0.2
+	set deltaTheta to (previous value * 0.9) + randomFloat() - randomFloat()
+	set phi to previous value/2 + deltaPhi/4
+	set deltaPhi to (previous value * 0.75) + randomFloat() - randomFloat()
+	
+	if randomFloat >= 0.25 {
+		Let centerPos be a new point with each component equal to cavePos.n + (randomInteger(4) - 2) * 0.2
+		// eg. centerPos.x = cavePos.x + (randomInteger(4) - 2) * 0.2
+		
+		Let radius be (height - centerPos.y) / height
+		set radius to 1.2 + (previous value * 3.5 + 1) * caveRadius
+		set radius to previous value * sin(len * Pi / caveLength) 
+		
+		fillOblateSpheroid( centerPos, radius, AIR)	
+	}
+}
+```
+
+where fillOblateSpheroid is a method which takes a central point, a radius and a fillBlockID to use on the block array. 
+
+For each entry (x,y,z) within -radius to +radius within the block array:
+```
+dx = x - center.x
+dy = y - center.y
+dz = z - center.z
+
+if (dx^2 + 2 * dy^2 + dz^2) < radius^2 and point (x,y,z) falls within level bounds {
+	if block(x,y,z) is STONE then replace block(x,y,z) with fillBlockID
+}
+```
+Due to the multiplication of dy^2 by 2 this results in spaces which are wider than they are high.
+
 ## Create ore veins
-// Todo
+
+The ore veins of coal, iron and gold are created in a similar manner to the caves, each is given an abundance value which affects the number of veins, vein length and radius of each vein. Abundances are;
+0.9 for coal, 0.7 for iron and 0.5 for gold.
+
+Number of veins is given by width x height x depth x abundance / 16384
+
+For each ore vein:
+```
+Let veinPos be a random point (x,y,z) within the (width,height,depth) space.
+Let veinLength be randomFloat() * randomFloat() * 75 * abundance
+
+Let theta be randomFloat() * Pi * 2
+Let deltaTheta be 0
+Let phi be randomFloat() * Pi * 2
+Let deltaPhi be 0
+
+for len in veinLength {
+	set veinPos.x to previous value + sin(theta) * cos(phi)
+	set veinPos.y to previous value + cos(theta) * cos(phi)
+	set veinPos.z to previous value + sin(phi)
+	
+	set theta to deltaTheta * 0.2
+	set deltaTheta to (previous value * 0.9) + randomFloat() - randomFloat()
+	set phi to previous value/2 + deltaPhi/4
+	// note unlike deltaPhi for caves, previous value is multiplied by 0.9 instead of 0.75
+	set deltaPhi to (previous value * 0.9) + randomFloat() - randomFloat()
+	
+	// simpler derivation of radius here then for caves
+	Let radius be abundance * sin(len * Pi / veinLength) + 1
+	
+	fillOblateSpheroid( veinPos, radius, oreBlockID)	
+}
+```
+
 ## Flood-fill water
 // Todo
 ## Flood-fill lava
