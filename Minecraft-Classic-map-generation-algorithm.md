@@ -111,7 +111,7 @@ for len in caveLength {
 	set cavePos.y to previous value + cos(theta) * cos(phi)
 	set cavePos.z to previous value + sin(phi)
 	
-	set theta to deltaTheta * 0.2
+	set theta to previous value + deltaTheta * 0.2
 	set deltaTheta to (previous value * 0.9) + randomFloat() - randomFloat()
 	set phi to previous value/2 + deltaPhi/4
 	set deltaPhi to (previous value * 0.75) + randomFloat() - randomFloat()
