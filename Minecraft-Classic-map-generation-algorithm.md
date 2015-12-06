@@ -56,6 +56,7 @@ If noise3.compute(x,z) /8 > 0 {
     set heightResult to heightLow
 } else {
     set heightResult to the maximum of heightLow and heightHigh
+    set heightResult to half its previous value
 }
 
 If heightResult < 0 {
