@@ -10,21 +10,28 @@ These are some useful pages from minecraft wiki:
 ##### Ice sliding
 (insert screenshot)
 
-ClassicalSharp:
-
 ClassiCube:
+
+ClassicalSharp:
 ***
 ##### Triple block jumps
 (insert screenshot)
 
-ClassicalSharp:
-
 ClassiCube:
+
+ClassicalSharp:
 ***
 ##### Liquid 'climbing'
 (insert screenshot)
 
+ClassiCube:
+
 ClassicalSharp:
+***
+##### Liquid 'bouncing'
+(insert screenshot)
 
 ClassiCube:
+
+ClassicalSharp:
 ***
