@@ -8,11 +8,22 @@ These are some useful pages from minecraft wiki:
 
 ## Physics cases
 ##### Ice sliding
+(insert screenshot)
+
 ClassicalSharp:
 
 ClassiCube:
 ***
-##### Triple jump blocks
+##### Triple block jumps
+(insert screenshot)
+
+ClassicalSharp:
+
+ClassiCube:
+***
+##### Liquid 'climbing'
+(insert screenshot)
+
 ClassicalSharp:
 
 ClassiCube:
