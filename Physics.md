@@ -8,11 +8,16 @@ These are some useful pages from minecraft wiki:
 
 ## Physics cases
 ##### Ice sliding
-(insert screenshot)
+| Image | Description |
+| ------------- | ------------- |
+| ![An image](https://docs.google.com/uc?id=0B3-MgrLED0ggVmdUZTBMcHNWOGs) | **ClassiCube** The client only appears to directly check if the block underneath is ice. This means it does not slide off ice into air, like the image. <br/> <br/> **ClassicalSharp** Duplicates the behaviour of ClassiCube.</p> |
 
-ClassiCube:
-
-ClassicalSharp:
+Proper ice sliding into air can be achieved by changing the check from ```BlockUnderFeet == Block.Ice``` to:
+```CSharp
+BoundingBox bb = CollisionBounds;
+bb.Min.Y -= 0.01f; bb.Max.Y = bb.Min.Y; 
+if( TouchesAny( bb, b => b == (byte)Block.Ice )
+```
 ***
 ##### Triple block jumps
 (insert screenshot)
