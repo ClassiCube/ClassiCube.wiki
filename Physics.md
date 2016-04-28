@@ -28,7 +28,7 @@ ClassiCube:
 
 ClassicalSharp:
 ***
-##### Liquid 'bouncing'
+##### Liquid 'bouncing/bobbing'
 (insert screenshot)
 
 ClassiCube:
