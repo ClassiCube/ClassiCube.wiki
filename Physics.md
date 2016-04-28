@@ -7,7 +7,7 @@ These are some useful pages from minecraft wiki:
 * [Bounding boxes](http://wiki.vg/Entities#Mobs)
 
 ***
-## Physics cases
+## Special cases
 ##### Ice sliding
 | Image | Description |
 | ------------- | ------------- |
