@@ -28,7 +28,7 @@ if( TouchesAny( bb, b => b == (byte)Block.Ice )
 ##### Lava bobbing
 | Image | Description |
 | ------------- | ------------- |
-| ![An image](https://docs.google.com/uc?id=0B3-MgrLED0ggOXFKWDA0LWRmOVk) | **ClassiCube** The client will bob up and down between the green circles. <br/> <br/> **ClassicalSharp** Is not 100% same.</p> |
+| ![An image](https://docs.google.com/uc?id=0B3-MgrLED0ggUGdURXR2S0V1eGc) | **ClassiCube** The client will bob up and down between the green circles. <br/> <br/> **ClassicalSharp** Is not 100% same.</p> |
 ***
 ##### Triple block jumps
 (insert screenshot)
