@@ -1,4 +1,4 @@
-Some block names have a special name for auto rotation when the player places a block that fits in one of the groups below, listed below:
+Block names can have a special suffix at the end, for auto rotation when the player places a block. The auto rotation groups are:
 
 [more detailed description and images]
 #### Directional
