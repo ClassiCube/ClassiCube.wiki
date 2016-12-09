@@ -13,7 +13,7 @@ Some block names have a special name for auto rotation, listed below:
 * _block name_-SW
 * _block name_-SE
 
-### Slabs
+#### Slabs
 * _block name_-D
 * _block name_-U
 
