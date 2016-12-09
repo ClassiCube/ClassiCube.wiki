@@ -1,4 +1,4 @@
-Some block names have a special name for auto rotation, listed below:
+Some block names have a special name for auto rotation when the player places a block that fits in one of the groups below, listed below:
 
 [more detailed description and images]
 #### Directional
