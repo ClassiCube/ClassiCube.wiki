@@ -1,14 +1,11 @@
 Some block names have a special name for auto rotation, listed below:
 
-text here
-
-image here
-
+[more detailed description and images]
 #### Directional
 * _block name_-N
-* _block name_-N
-* _block name_-N
-* _block name_-N
+* _block name_-S
+* _block name_-W
+* _block name_-E
 
 #### Corners
 * _block name_-NW
