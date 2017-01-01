@@ -17,7 +17,7 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 * _block name_-D
 * _block name_-U
 
-#### Pillar
+#### Pillars/Poles
 * _block name_-NS
 * _block name_-WE
 * _block name_-UD
