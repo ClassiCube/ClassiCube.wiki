@@ -11,3 +11,5 @@ Welcome to the ClassicalSharp wiki!
 
 ### Architectural details
 [Physics details](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Physics)
+
+[Special block names](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Special-block-names)
