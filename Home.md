@@ -1,11 +1,12 @@
 Welcome to the ClassicalSharp wiki!
 
+***
+
 ### Reverse engineered (high level) documentation
 
 [Lava/Water animation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-lava-animation-algorithm.)
 
 [Map generation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-map-generation-algorithm) (much thanks to Jerralish)
-
 
 ***
 
