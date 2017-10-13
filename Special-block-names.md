@@ -15,6 +15,8 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 * _block name_-SW
 * _block name_-SE
 
+![NW/NE/SW/SE](https://i.imgur.com/qs39FGs.png)
+
 #### Slabs
 * _block name_-D
 * _block name_-U
