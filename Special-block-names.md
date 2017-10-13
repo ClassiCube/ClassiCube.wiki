@@ -33,4 +33,4 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 * _block name_-WE
 * _block name_-UD
 
-![NS/WE/UD](https://i.imgur.com/2HTr5r0.png)
+![NS/WE/UD](https://i.imgur.com/iz5ZXe9.png)
