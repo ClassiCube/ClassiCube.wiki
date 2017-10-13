@@ -1,6 +1,5 @@
 Block names can have a special suffix at the end, for auto rotation when the player places a block. The auto rotation groups are:
 
-[more detailed description and images]
 #### Directional
 * _block name_-N
 * _block name_-S
@@ -8,6 +7,8 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 * _block name_-E
 
 ![N/S/E/W](https://i.imgur.com/kH3XQWR.png)
+
+***
 
 #### Corners
 * _block name_-NW
@@ -17,11 +18,15 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 
 ![NW/NE/SW/SE](https://i.imgur.com/H0Gyq7C.png)
 
+***
+
 #### Slabs
 * _block name_-D
 * _block name_-U
 
 ![D/U](https://i.imgur.com/KyIshlK.png)
+
+***
 
 #### Pillars/Poles
 * _block name_-NS
