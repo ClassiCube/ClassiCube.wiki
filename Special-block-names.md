@@ -6,7 +6,7 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 * _block name_-W
 * _block name_-E
 
-![N/S/E/W](https://i.imgur.com/28kHO7Y.png)
+![N/S/E/W](https://i.imgur.com/NSXwdKd.png)
 
 ***
 
