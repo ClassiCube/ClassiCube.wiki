@@ -28,9 +28,9 @@ Block names can have a special suffix at the end, for auto rotation when the pla
 
 ***
 
-#### Pillars/Poles
+#### Pillars/Poles/Walls
 * _block name_-NS
 * _block name_-WE
-* _block name_-UD
+* _block name_-UD (this can be omitted, useful for just walls)
 
 ![NS/WE/UD](https://i.imgur.com/iz5ZXe9.png)
