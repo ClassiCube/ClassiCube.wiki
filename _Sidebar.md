@@ -1,0 +1,11 @@
+![ClassiCube](http://media.indiedb.com/images/downloads/1/130/129137/classicube_larg.png)
+### Official Wiki & Documentation
+
+* [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
+***
+* [MC Classic Lava Animation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-lava-animation-algorithm)
+* [Dig animation detail](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Dig-animation-details)
+* [MC Classic Map Generation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-map-generation-algorithm)
+* [Phyiscs](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Physics)
+* [Position of the player's arm](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Position-of-the-player's-arm-in-1st-person,-from-Survival-Test)
+* [Special Block Name](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Special-block-names)
