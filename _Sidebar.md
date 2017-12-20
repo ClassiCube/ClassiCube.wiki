@@ -4,7 +4,7 @@
 * [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
 ***
 * [MC Classic Lava Animation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-lava-animation-algorithm)
-* [Dig animation detail](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Dig-animation-details)
+* [Dig Animation Detail](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Dig-animation-details)
 * [MC Classic Map Generation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-map-generation-algorithm)
 * [Phyiscs](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Physics)
 * [Position of the player's arm](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Position-of-the-player's-arm-in-1st-person,-from-Survival-Test)
