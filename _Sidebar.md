@@ -3,6 +3,11 @@
 
 * [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
 ***
+### Users
+* Frequently Asked Questions
+***
+
+### Developers
 * [MC Classic Lava Animation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-lava-animation-algorithm)
 * [Dig Animation Detail](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Dig-animation-details)
 * [MC Classic Map Generation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-map-generation-algorithm)
