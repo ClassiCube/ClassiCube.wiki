@@ -1,7 +1,5 @@
 ### Welcome to the official ClassicalSharp wiki and documentation! 
-This wiki covers almost everything about ClassicalSharp. Our goal is to put on much information on the wiki as possible and to prevent spam about > When will Survival Test be added?!?.
-
-
+This wiki covers almost everything about ClassicalSharp. Our goal is to put on much information on the wiki as possible and to prevent spam such as `When will Survival Test be added?!`.
 
 ***
 
