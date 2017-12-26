@@ -16,6 +16,7 @@ In order for Auto-Rotate to do its job properly you need to name your blocks wit
 These suffixes stand for North, South, West and East, and should come after the block name without a space. For example: Wood wall-N, Wood wall-S, Wood wall-W, Wood wall-E.
 
 ![N/S/E/W](https://cdn.discordapp.com/attachments/293663784290222080/395160391518388234/unknown.png)
+
 It should be noted that you may press F7 in-game to see the red and blue line. The blue line always points south from your feet.
 
 ***
