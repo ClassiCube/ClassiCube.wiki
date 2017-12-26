@@ -5,7 +5,7 @@ However, after you've added these variants to complete the set, you may find it 
 This is where "Auto-Rotate" comes in. You may have noticed this turning on and off if you pressed the F6 key in-game.
 If you're placing a block with other defined rotations, Auto-Rotate automatically picks the correct block rotation for you to place.
 
-In order for Auto-Rotate to do its job properly you need to name your blocks with the recognized rotation endings that are detailed below:
+For Auto-Rotate to work, you must name your blocks with special endings/suffixes that are detailed below:
 
 #### Directional endings
 * -N
