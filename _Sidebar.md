@@ -3,8 +3,9 @@
 
 * [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
 ***
-### Users
+### Users (WIP)
 * Frequently Asked Questions
+* Setting up a MC Classic Server
 ***
 
 ### Developers
