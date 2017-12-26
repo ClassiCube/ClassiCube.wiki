@@ -12,6 +12,7 @@ In order for Auto-Rotate to do its job properly you need to give your blocks the
 * -S
 * -W
 * -E
+
 These suffixes stand for North, South, West and East, and should come after the block name without a space. For example:
 Wood wall-N
 Wood wall-S
