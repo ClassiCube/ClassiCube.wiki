@@ -39,8 +39,8 @@ These suffixes stand for Northwest, Northeast, Southwest and Southeast.
 ***
 
 #### Slab endings
-* -D
-* -U
+* -D ``` Min (0, 0, 0) : Max (16, 8, 16)```
+* -U ``` Min (0, 8, 0) : Max (16, 16, 16)```
 
 These suffixes stand for Down and Up.
 
