@@ -55,7 +55,7 @@ In turn, the majority of the time spent rendering the 3D parts of the game (4032
 
 If you switch to the **Bottom-Up** tab, you can see a bottom up view of what specifically takes the most time to execute.
 
-*(Note: for analysing the webclient's performance, this is usually less useful than the top down view, but can still provide some insight)*
+*(Note: for analysing webclient's performance, this is usually less useful than the top down view, but can still provide some insight)*
 
 For example:
 
