@@ -31,7 +31,7 @@ The two main areas that should be noted are
 1. Scripting
 2. Rendering
 
-Generally, `Scripting` should take up more time than `Rendering`.
+`Scripting` should usually take up more time than `Rendering`.
 
 ---
 
