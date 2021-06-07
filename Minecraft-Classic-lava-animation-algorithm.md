@@ -1,6 +1,6 @@
 _From goodlyay's dropbox_
 
-Huge thanks to my dad (John Alvarado) for doing most of the work in figuring this out.
+Thanks to John Alvarado for doing most of the work in figuring this out.
 
 The algorithm uses a 3-layer cellular automata to simulate a dynamic heated fluid.
 The texture is a visualization of the heat of this fluid.
