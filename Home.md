@@ -1,5 +1,5 @@
-### Welcome to the official ClassicalSharp wiki and documentation! 
-This wiki covers almost everything about ClassicalSharp. Our goal is to put on much information on the wiki as possible and to prevent spam such as `When will Survival Test be added?!`.
+### Welcome to the official ClassiCube wiki and documentation! 
+This wiki is a centralised location for detailing reverse engineered documentation and technical documentation about the client
 
 ***
 
