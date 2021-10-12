@@ -5,13 +5,13 @@ This wiki is a centralised location for detailing reverse engineered documentati
 
 ### Reverse engineered (high level) documentation
 
-[Lava/Water animation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-lava-animation-algorithm)
+[[Lava/Water animation|Minecraft-Classic-lava-animation-algorithm]]
 
-[Map generation](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Minecraft-Classic-map-generation-algorithm) (much thanks to Jerralish)
+[[Map generation|Minecraft-Classic-map-generation-algorithm]] (much thanks to Jerralish)
 
 ***
 
 ### Architectural details
-[Physics details](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Physics)
+[[Physics details|Physics]] 
 
-[Special block names](https://github.com/UnknownShadow200/ClassicalSharp/wiki/Special-block-names)
+[[Special block names|Directional-blocks-and-auto-rotate]]
