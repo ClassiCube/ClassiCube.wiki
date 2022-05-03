@@ -322,7 +322,7 @@ Repeat 20 times {
 }
 ```
 
-Where **isSpaceForTree()** is a method which checks for an empty region of AIR blocks treeHeight high and with a width and depth of 3 by 3 for the trunk and 5 by 5 for the canopy (the last 3 layers). This position is centered on the given position x,z coordinates and upwards from the y coordinate.
+Where **isSpaceForTree()** is a method which checks for an empty region of AIR blocks treeHeight high and with a width and depth of 3 by 3 for the trunk and 5 by 5 for the canopy (the last 3 layers). This position is centered on the given position x,z coordinates and upwards from the y coordinate. It also checks if the block directly below the trees position is a grass block.
 
 If such a space is found then isSpaceForTree() returns true, otherwise false.
 
@@ -341,6 +341,8 @@ Key:
 O tree trunk
 % contains leaves 50% of the time
 ```
+
+After this, it creates the rest of the trunk and sets the block below the trunk to dirt.
 
 # Final adjustments to returned object
 
