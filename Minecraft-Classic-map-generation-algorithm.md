@@ -283,6 +283,7 @@ Repeat 20 times {
 	
 	Repeat 5 times {
 		Set mushPos (x,z) to previous values + randomInteger(6) - randomInteger(6)
+		Set mushPos (y) to previous value + randomInteger(2) - randomInteger(2)
 		
 		If mushPos is within level bounds and mushPos.y < heightMap( mushPos )-1 {
 			Set blockBelow to be block( mushPos.x, mushPos.y-1, mushPos.z )
