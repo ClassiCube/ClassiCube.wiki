@@ -114,7 +114,7 @@ This step involves creating multiple snaking caves of variable length which vary
 For each cave:
 ```
 Let cavePos be a random point (x,y,z) within the (width,height,depth) space.
-Let caveLength be randomFloat() * randomFloat() * 200
+Let caveLength be floor((randomFloat() + randomFloat()) * 200)
 
 //cave direction is given by two angles and corresponding rate of change in those angles,
 //spherical coordinates perhaps?
@@ -127,8 +127,8 @@ Let caveRadius be randomFloat() * randomFloat()
 
 for len in caveLength {
 	set cavePos.x to previous value + sin(theta) * cos(phi)
-	set cavePos.z to previous value + cos(theta) * cos(phi)
-	set cavePos.y to previous value + sin(phi)
+	set cavePos.y to previous value + cos(theta) * cos(phi)
+	set cavePos.z to previous value + sin(phi)
 	
 	set theta to previous value + deltaTheta * 0.2
 	set deltaTheta to (previous value * 0.9) + randomFloat() - randomFloat()
