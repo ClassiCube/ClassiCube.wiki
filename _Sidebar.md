@@ -15,3 +15,7 @@
 * [[Physics|Physics]]
 * [[Position of the player's arm|Position-of-the-player's-arm-in-1st-person,-from-Survival-Test]]
 * [[Directional Blocks & Auto Rotate|Directional-blocks-and-auto-rotate]]
+
+### Client
+* [[Analysing webclient performance|Analysing-performance-(Webclient)]]
+* [[Investigating freezes (Windows)|Seeing-why-the-game-is-frozen-(Windows)]]
