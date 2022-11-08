@@ -1,5 +1,5 @@
 1. Get process hacker https://processhacker.sourceforge.io/ 
-2. Double click classicube.exe in processes list 
+2. Double click the **second / child** ClassiCube.exe in processes list 
 3. Go to Threads tab 
 4. Double click first line in list to get stacktrace
 
