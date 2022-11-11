@@ -18,4 +18,4 @@
 
 ### Client
 * [[Analysing webclient performance|Analysing-performance-(Webclient)]]
-* [[Investigating freezes (Windows)|Seeing-why-the-game-is-frozen-(Windows)]]
+* [[Investigating freezes|Seeing-why-the-game-is-frozen]]
