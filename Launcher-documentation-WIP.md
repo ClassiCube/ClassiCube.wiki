@@ -11,21 +11,11 @@ You can use the following method to switch the active Screen:
 void Launcher_SetScreen(struct LScreen* screen);
 ```
 
-Example usage:
-```C
-void SimpleScreen_SetActive(void) {
-	struct SimpleScreen* s = &SimpleScreen;
-	LScreen_Reset((struct LScreen*)s);
-	s->Init = SimpleScreen_Init;
-
-	s->title = "Title text";
-	Launcher_SetScreen((struct LScreen*)s);
-}
-```
-
 ## What makes up a Launcher Screen
 
 A Launcher Screen (shorted to `LScreen`) consists of the following members:
+
+TODO: Talk about LScreen_Reset somewhere
 
 ### Required members
 
@@ -113,6 +103,19 @@ TODO
 
 ### Slider widgets
 
-## Complete example
+# Complete example
 
 TODO
+
+
+Example usage:
+```C
+void SimpleScreen_SetActive(void) {
+	struct SimpleScreen* s = &SimpleScreen;
+	LScreen_Reset((struct LScreen*)s);
+	s->Init = SimpleScreen_Init;
+
+	s->title = "Title text";
+	Launcher_SetScreen((struct LScreen*)s);
+}
+```
