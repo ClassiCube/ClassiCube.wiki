@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 In contrast to the in-game GUI, the Launcher only displays one Screen at a time
 
@@ -11,7 +11,7 @@ You can use the following method to switch the active Screen:
 void Launcher_SetScreen(struct LScreen* screen);
 ```
 
-## What makes up a Launcher Screen
+# Launcher Screen
 
 A Launcher Screen (shorted to `LScreen`) consists of the following members:
 
@@ -83,15 +83,18 @@ How a launcher screen works
 
 Init
 Showing
-
-Widget layout
-
 Background drawing
 
 
-## Widgets
+# Launcher Widgets
 
 TODO
+
+## Widget layout / positioning
+
+TODO. talk about anchoring and offsets
+
+## Widget types
 
 ### Button widgets
 
