@@ -18,11 +18,11 @@ For Auto-Rotate to work, you must name your blocks with special endings/suffixes
 
 These suffixes stand for North, South, West and East, and should come after the block name without a space. For example: Wood wall-N, Wood wall-S, Wood wall-W, Wood wall-E.
 
-![N/S/E/W](https://cdn.discordapp.com/attachments/293663784290222080/395160391518388234/unknown.png)
+![image](https://github.com/user-attachments/assets/ecdbd633-cde0-404a-a5b9-740d977fbae2)
 
 If you make a block such as a chest, remember that the Chest-N should have its front facing south. This way it will face you when you place it.
 
-It should be noted that you may press F7 in-game to see the red and blue line. The blue line always points south from your feet.
+It should be noted that you may press F7 in-game to see the red and blue line. The blue line always points south.
 
 ***
 
@@ -34,7 +34,7 @@ It should be noted that you may press F7 in-game to see the red and blue line. T
 
 These suffixes stand for Northwest, Northeast, Southwest and Southeast.
 
-![NW/NE/SW/SE](https://cdn.discordapp.com/attachments/293663784290222080/395161827933290496/unknown.png)
+![image](https://github.com/user-attachments/assets/94cee1bf-f8bf-4aad-bb23-a7b510a22dc3)
 
 ***
 
@@ -44,7 +44,7 @@ These suffixes stand for Northwest, Northeast, Southwest and Southeast.
 
 These suffixes stand for Down and Up.
 
-![D/U](https://cdn.discordapp.com/attachments/293663784290222080/395162255596978177/unknown.png)
+![image](https://github.com/user-attachments/assets/227b39f0-871a-4893-bc33-c0bd32c17d4c)
 
 ***
 
@@ -55,7 +55,7 @@ These suffixes stand for Down and Up.
 
 These suffixes stand for North/South, West/East and Up/Down
 
-![NS/WE/UD](https://cdn.discordapp.com/attachments/293663784290222080/395170677507883009/unknown.png)
+![image](https://github.com/user-attachments/assets/f551fec2-8ee6-45af-8635-6827dbada4bb)
 
 Note that if you do not include a "-UD" variant, auto-rotate will determine which block to place based on the direction you're looking when you place it. This makes it useful for fence or centered wall type blocks:
 
