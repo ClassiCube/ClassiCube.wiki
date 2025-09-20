@@ -3,7 +3,8 @@ Found by looking at the decompiled Minecraft Classic source code in ClassiCube c
 Note: All variable names were made up in the process of deobfuscating the code.
 
 Relevant variables starting values:
-```bool applyBreakAnim = false;
+```
+bool applyBreakAnim = false;
 int breakAnimTicks = 7; //how many ticks it takes for the block break animation to complete. This is a constant variable.
 int breakTimer = 0;
 ```
